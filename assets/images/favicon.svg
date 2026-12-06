@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Saravana Painting Service logo">
+  <rect width="64" height="64" rx="14" fill="#1f3d4a"/>
+  <path d="M10 40c8-7 16-9 24-7s14 1 20-5v10c-6 6-12 7-20 5s-16 0-24 7z" fill="#7cc6b8"/>
+  <rect x="20" y="12" width="26" height="10" rx="3" fill="#f6f8f5"/>
+  <path d="M46 17h4v9H33v6" fill="none" stroke="#f6f8f5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="30.5" y="31" width="5" height="14" rx="2" fill="#f6f8f5"/>
+</svg>

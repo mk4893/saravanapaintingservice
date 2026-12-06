@@ -1,29 +1,30 @@
 {
+  "_source": "Google reviews, copied word for word on 6 Dec 2026",
+  "all_reviews_link": "https://www.google.com/maps?cid=17917004140265428314",
   "testimonials": [
     {
-      "name": "John Doe",
-      "location": "New York, NY",
-      "testimonial": "The painting service was exceptional! They transformed my living room into a beautiful space. Highly recommend!"
+      "name": "Madhusudhan N.",
+      "testimonial": "We had a great experience working with Mr. Anand. He was punctual, professional and gave a lot of interesting ideas. His pricing was reasonable and he finished work on time. Kept us updated at all times and executed what he promised to perfection. Highly recommended."
     },
     {
-      "name": "Jane Smith",
-      "location": "Los Angeles, CA",
-      "testimonial": "Professional and efficient! The team was friendly and did a fantastic job on my house exterior."
+      "name": "Mukunthan M.",
+      "testimonial": "Mr. Anand did a very good job, painted exterior for my house. The cost is so affordable without compromising the quality. Overall a good service. Highly recommended."
     },
     {
-      "name": "Emily Johnson",
-      "location": "Chicago, IL",
-      "testimonial": "I love my new office space! The colors they suggested were perfect, and the quality of work is top-notch."
+      "name": "Viveka V.",
+      "testimonial": "We hired them to paint our enamel door and grill gate, and they did an excellent job! The finish was neat, smooth, and exactly what we expected. Great workmanship and attention to detail. Highly satisfied with their service and would definitely recommend them!"
     },
     {
-      "name": "Michael Brown",
-      "location": "Houston, TX",
-      "testimonial": "Great experience from start to finish. The painters were punctual and very skilled."
+      "name": "Ambika",
+      "testimonial": "We contacted saravana painting service last week. They immediately responded with cost quote. Cost is very affordable but painting is top notch. Recommended to everyone who are looking for great quality at affordable cost"
     },
     {
-      "name": "Sarah Davis",
-      "location": "Miami, FL",
-      "testimonial": "I was impressed with the attention to detail. My kitchen looks amazing now!"
+      "name": "Gayathri D.",
+      "testimonial": "I’m extremely happy with the painting service. The team maintained cleanliness throughout the process and completed the work on time. The color finish and detailing exceeded my expectations. Truly professional and reliable service!"
+    },
+    {
+      "name": "Avinash K.",
+      "testimonial": "Inspect existing walls, suggest solution, quality work in painting and clean handover after work. I would suggest saravana painting service."
     }
   ]
 }
