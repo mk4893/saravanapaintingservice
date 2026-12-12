@@ -266,7 +266,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: #c8d8d6; padding: 56px 0 24px; margin-top: 0; }
-.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 32px; }
+.footer-grid { display: grid; grid-template-columns: 1.3fr .8fr 1fr 1.3fr; gap: 28px; }
 .site-footer h3 { color: #fff; font-size: 1.05rem; font-family: var(--font-body); letter-spacing: .04em; }
 .site-footer a { color: #fff; text-decoration: none; overflow-wrap: anywhere; }
 .site-footer a:hover { color: #a8dccf; }
@@ -343,3 +343,15 @@ p { margin: 0 0 1em; }
 .review b { display: block; color: var(--ink); }
 .review small { color: var(--muted); font-size: .8rem; }
 .reviews-more { text-align: center; margin: 30px 0 0; }
+
+/* ---------- Area pages & links ---------- */
+.area-links { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.area-link { display: flex; flex-direction: column; gap: 4px; padding: 22px; border-radius: var(--radius); background: #fff; text-decoration: none; color: var(--ink); border: 1px solid rgba(31,61,74,.08); box-shadow: 0 4px 16px rgba(31,61,74,.06); transition: transform .15s ease, box-shadow .15s ease; }
+.area-link:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.area-link span { width: 40px; height: 40px; border-radius: 12px; background: var(--sand); color: var(--paint-dark); display: grid; place-items: center; margin-bottom: 6px; }
+.area-link span svg { width: 22px; height: 22px; }
+.area-link b { font-family: var(--font-head); font-size: 1.25rem; }
+.area-link small { color: var(--paint-dark); font-weight: 600; }
+.area-svc a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.area-svc a:hover { color: var(--paint-dark); }
+@media (max-width: 640px) { .area-links { grid-template-columns: 1fr; } }
